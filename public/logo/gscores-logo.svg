@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield background -->
+  <path d="M100 10 L170 50 L170 150 L100 190 L30 150 L30 50 Z" fill="#120D1C" stroke="#8B5CF6" stroke-width="3"/>
+  
+  <!-- Stylized G -->
+  <path d="M70 70 Q70 50 90 50 L130 50 Q150 50 150 70 L150 110 Q150 130 130 130 L110 130 L110 90 L130 90 L130 70 L90 70 Q70 70 70 90 L70 130 Q70 150 90 150 L130 150 Q150 150 150 130" fill="#8B5CF6" stroke="#F8F7FF" stroke-width="2"/>
+  
+  <!-- Inner accent -->
+  <circle cx="100" cy="100" r="20" fill="#5B21B6" opacity="0.3"/>
+  
+  <!-- Text -->
+  <text x="100" y="175" text-anchor="middle" fill="#F8F7FF" font-family="serif" font-size="16" font-weight="bold">GSCORES</text>
+</svg>
